@@ -10,7 +10,7 @@
 
             <ResourceTable
                 :shouldShowColumnBorders="false"
-                :fields="resources[ 0 ].fields ?? []"
+                :fields="resources[ 0 ]?.fields ?? []"
                 :resources="resources"/>
 
         </LoadingView>
